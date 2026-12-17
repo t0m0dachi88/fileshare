@@ -1,0 +1,6 @@
+name,email
+Valid One,valid1@example.com
+Bad Email One,not-an-email
+Valid Two,  VALID2@EXAMPLE.COM  
+Bad Email Two,missing-domain@
+Valid Three,valid3@example.org

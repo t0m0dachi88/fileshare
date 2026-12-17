@@ -1,0 +1,7 @@
+name,email
+Alice First,alice@example.com
+Bob First,bob@example.com
+Bob Duplicate,BOB@EXAMPLE.COM
+Carol First,carol@example.com
+Dave First,dave@example.com
+Alice CrossBatchDup,alice@example.com

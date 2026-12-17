@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+!.env.example
+.git
+test
+uploads
+README.md
+vercel.json
+docker-compose.yml
